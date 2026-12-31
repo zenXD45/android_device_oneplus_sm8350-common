@@ -1,0 +1,2 @@
+# Widevine DRM HAL placed under /odm/bin/hw on Realme/OnePlus SM8350
+/(odm|vendor/odm)/bin/hw/android\.hardware\.drm@[0-9]+\.[0-9]+-service\.widevine    u:object_r:hal_drm_widevine_exec:s0

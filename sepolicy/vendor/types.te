@@ -1,0 +1,4 @@
+# Flashlight (torch) sysfs nodes on pm8350c — labeled in genfs_contexts,
+# written by cameraserver (cameraserver.te). The declaration lived in the
+# original source world's sepolicy set; carried here.
+type sysfs_torch, fs_type, sysfs_type;

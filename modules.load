@@ -16,6 +16,7 @@ horae_shell_temp.ko
 it913x.ko
 llcc_perfmon.ko
 m88rs6000t.ko
+sia81xx_dlkm.ko
 machine_dlkm.ko
 max2165.ko
 mbhc_dlkm.ko
